@@ -1,0 +1,31 @@
+# Datos de acceso
+configuracion.php
+.env
+.env.*
+*.log
+
+# Fotos subidas por los usuarios
+fotoss/*
+!fotoss/.gitkeep
+!fotoss/.htaccess
+proimg/*
+!proimg/.gitkeep
+!proimg/.htaccess
+
+# Dependencias y compilados
+node_modules/
+vendor/
+packages/
+bin/
+obj/
+
+# Bases de datos locales
+*.mdf
+*.ldf
+
+# Web Page Maker, sistema y editores
+*.wss
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
